@@ -27,4 +27,4 @@ Thumbs.db
 # Database files (for testing)
 *.sst
 *.log
-MANIFEST
+/MANIFEST
